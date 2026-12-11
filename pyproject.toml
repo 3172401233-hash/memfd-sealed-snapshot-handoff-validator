@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "memfd-sealed-snapshot-handoff-validator"
+version = "1.0.0"
+description = "Bounded, generation-fenced multi-tenant memfd sealed snapshot handoff validator (SCM_RIGHTS, F_SEAL_WRITE, real process lab, SLO and memory caps)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "feedback task" }]
+dependencies = []
+
+[project.scripts]
+memfd-snapshot-validator = "memfd_snapshot_validator.cli:main"
+
+[tool.setuptools]
+packages = ["memfd_snapshot_validator"]
